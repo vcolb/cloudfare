@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BlockSpell Quest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">⛏️</div>
+      <div>
+        <div class="title">BlockSpell Quest</div>
+        <div class="subtitle">Minecraft-inspired spelling — no timers, all fun.</div>
+      </div>
+    </div>
+
+    <div class="top-actions">
+      <button id="musicBtn" class="btn btn-secondary" type="button" aria-pressed="false">Music: Off</button>
+      <button id="sfxBtn" class="btn btn-secondary" type="button" aria-pressed="true">SFX: On</button>
+      <button id="resetBtn" class="btn btn-danger" type="button">Reset</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <!-- LEFT: Setup / Word List -->
+    <section class="panel">
+      <h2>🧱 Word Vault</h2>
+      <p class="muted">
+        Paste words (one per line). These stay on this device only (no signup, no accounts).
+      </p>
+
+      <div class="stack">
+        <textarea id="wordsInput" rows="8" placeholder="cat
+dog
+mountain
+diamond
+adventure"></textarea>
+
+        <div class="row">
+          <button id="saveWordsBtn" class="btn" type="button">Save Words</button>
+          <button id="loadDemoBtn" class="btn btn-secondary" type="button">Load Demo Set</button>
+        </div>
+
+        <div class="row">
+          <label class="fileLabel">
+            <input id="fileInput" type="file" accept=".txt" />
+            Import .txt
+          </label>
+          <button id="exportWordsBtn" class="btn btn-secondary" type="button">Export .txt</button>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3>🎛️ Mode</h3>
+        <div class="grid2">
+          <label class="cardOpt">
+            <input type="radio" name="mode" value="standard" checked />
+            <div>
+              <div class="optTitle">Standard</div>
+              <div class="optSub">Fast feedback, lively.</div>
+            </div>
+          </label>
+
+          <label class="cardOpt">
+            <input type="radio" name="mode" value="gentle" />
+            <div>
+              <div class="optTi
